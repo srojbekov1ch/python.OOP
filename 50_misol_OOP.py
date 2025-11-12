@@ -395,22 +395,22 @@
 # oqituvchi = Oqituvchi("Yulduz","ingliz tili","IELTS-9")
 # print(oqituvchi.info())
 # 25
-class Fakultet:
-    def __init__(self, nom, talabalar_soni):
-        self.nom = nom
-        self.talabalar_soni = talabalar_soni
-    def info(self):
-        return f"{self.nom} fakulteti\ntalabalar soni: {self.talabalar_soni})"
-class Universitet:
-    def __init__(self, nom):
-        self.nom = nom
-        self.fakultetlar = []
-    def fakultet_qoshish(self, fakultet):
-        self.fakultetlar.append(fakultet)
-    def fakultetlar_royxati(self):
-        print(f"\n{self.nom} universitetidagi fakultetlar:")
-        for f in self.fakultetlar:
-            print(f"  - {f.info()}")
+# class Fakultet:
+#     def __init__(self, nom, talabalar_soni):
+#         self.nom = nom
+#         self.talabalar_soni = talabalar_soni
+#     def info(self):
+#         return f"{self.nom} fakulteti\ntalabalar soni: {self.talabalar_soni})"
+# class Universitet:
+#     def __init__(self, nom):
+#         self.nom = nom
+#         self.fakultetlar = []
+#     def fakultet_qoshish(self, fakultet):
+#         self.fakultetlar.append(fakultet)
+#     def fakultetlar_royxati(self):
+#         print(f"\n{self.nom} universitetidagi fakultetlar:")
+#         for f in self.fakultetlar:
+#             print(f"  - {f.info()}")
 # 26
 # class Avto:
 #     def __init__(self, marka, model, yil, narx):
@@ -475,7 +475,7 @@ class Universitet:
 #         sorted_players = sorted(self.oyinchilar, key=lambda x: x.ball, reverse=True)
 #         for i, o in enumerate(sorted_players, 1):
 #             print(f"  {i}. {o.info()}")
-# # 30. Restoran class
+# 30. Restoran class
 # class Restoran:
 #     def __init__(self, nom):
 #         self.nom = nom
@@ -486,91 +486,338 @@ class Universitet:
 #         print(f"\n{self.nom} restorani menyusi:")
 #         for i, taom in enumerate(self.taomlar, 1):
 #             print(f"  {i}. {taom['nom']} - {taom['narx']} so'm")
-# # ===== MISOLLAR =====
-# if __name__ == "__main__":
-#     print("=" * 50)
-#     print("13-14. KUTUBXONA VA KITOBLAR")
-#     print("=" * 50)
-#     kutubxona = Kutubxona("Alisher Navoiy kutubxonasi")
-#     kitob1 = Kitob("O'tkan kunlar", "Abdulla Qodiriy", 400)
-#     kitob2 = Kitob("Mehrobdan chayon", "Abdulla Qahhor", 320)
-#     kutubxona.kitob_qoshish(kitob1)
-#     kutubxona.kitob_qoshish(kitob2)
-#     kutubxona.barcha_kitoblar()
+# 31
+# class Taom:
+#     def __init__(self, nom, narx, kaloriya):
+#         self.nom = nom
+#         self.narx = narx
+#         self.kaloriya = kaloriya
     
-#     print("\n" + "=" * 50)
-#     print("15. DO'KON VA MAHSULOTLAR")
-#     print("=" * 50)
-#     dokon = Dokon("Korzinka")
-#     dokon.mahsulot_qoshish(Mahsulot("Non", 3000, 50))
-#     dokon.mahsulot_qoshish(Mahsulot("Sut", 12000, 30))
-#     dokon.mahsulotlar_royxati()
+#     def taom(self):
+#         return f"{self.nom} - {self.narx} so'm, {self.kaloriya} kkal"
+# taom1 = Taom("Hot Dog",10000,"100")
+# print(Taom.taom1())
+# 32
+# class Restoran:
+#     def __init__(self, nom):
+#         self.nom = nom
+#         self.taomlar = []
+#     def taom_qoshish(self, taom):
+#         self.taomlar.append(taom)
+#     def menyu_chiqarish(self):
+#         print(f"\n{self.nom} restorani menyusi:")
+#         print("-" * 50)
+#         for i, taom in enumerate(self.taomlar, 1):
+#             print(f"{i}. {taom}")
+# # 33. Kompyuter class
+# class Kompyuter:
+#     def __init__(self, model):
+#         self.model = model
+#         self.dasturlar = []
     
-#     print("\n" + "=" * 50)
-#     print("16. HAYVONLAR")
-#     print("=" * 50)
-#     it = Hayvon("Rex", "It")
-#     mushuk = Hayvon("Murka", "Mushuk")
-#     print(it.ovoz_chiqarish())
-#     print(mushuk.ovoz_chiqarish())
+#     def dastur_qoshish(self, dastur):
+#         self.dasturlar.append(dastur)
+#         print(f"{dastur} dasturi o'rnatildi")
     
-#     print("\n" + "=" * 50)
-#     print("17. UY MA'LUMOTLARI")
-#     print("=" * 50)
-#     uy = Uy("Toshkent sh., Yunusobod tumani, 5-mavze", 4)
-#     print(uy.info())
+#     def dasturlar_royxati(self):
+#         print(f"\n{self.model} kompyuteridagi dasturlar:")
+#         for dastur in self.dasturlar:
+#             print(f"- {dastur}")
+
+
+# # 34. Dastur class
+# class Dastur:
+#     def __init__(self, nom, versiya, ishlab_chiquvchi):
+#         self.nom = nom
+#         self.versiya = versiya
+#         self.ishlab_chiquvchi = ishlab_chiquvchi
     
-#     print("\n" + "=" * 50)
-#     print("18. OILA")
-#     print("=" * 50)
-#     oila = Oila("Karimovlar")
-#     oila.azo_qoshish(Shaxs("Alisher", 45, "Ota"))
-#     oila.azo_qoshish(Shaxs("Malika", 40, "Ona"))
-#     oila.azo_qoshish(Shaxs("Javohir", 18, "O'g'il"))
-#     oila.oila_info()
+#     def __str__(self):
+#         return f"{self.nom} v{self.versiya} ({self.ishlab_chiquvchi})"
+
+
+# # 35. Bank class
+# class Bank:
+#     def __init__(self, nom):
+#         self.nom = nom
+#         self.mijozlar = []
     
-#     print("\n" + "=" * 50)
-#     print("19-20. STADION VA SPORTCHILAR")
-#     print("=" * 50)
-#     stadion = Stadion("JAR")
-#     stadion.sportchi_qoshish(Sportchi("Eldor Shomurodov", "Futbol", "25 gol"))
-#     stadion.sportchi_qoshish(Sportchi("Akmal Paiziev", "Boks", "20 g'alaba"))
-#     stadion.sportchilar_royxati()
+#     def mijoz_qoshish(self, mijoz):
+#         self.mijozlar.append(mijoz)
+#         print(f"{mijoz.ism} mijoz qo'shildi")
     
-#     print("\n" + "=" * 50)
-#     print("21. KOMPANIYA VA ISHCHILAR")
-#     print("=" * 50)
-#     kompaniya = Kompaniya("Uzinfocom")
-#     kompaniya.ishchi_qoshish(Ishchi("Sardor", "Dasturchi", 8000000))
-#     kompaniya.ishchi_qoshish(Ishchi("Zilola", "Dizayner", 6000000))
-#     kompaniya.ishchilar_royxati()
+#     def mijozlar_royxati(self):
+#         print(f"\n{self.nom} mijozlari:")
+#         for mijoz in self.mijozlar:
+#             print(f"- {mijoz}")
+
+
+# # 36. Mijoz class
+# class Mijoz:
+#     def __init__(self, ism, balans=0):
+#         self.ism = ism
+#         self.balans = balans
     
-#     print("\n" + "=" * 50)
-#     print("22-23. KINOTEATR")
-#     print("=" * 50)
-#     kinoteatr = KinoTeatr("Amir Temur")
-#     kinoteatr.kino_qoshish(Kino("Avengers", "Fantastika", 142))
-#     kinoteatr.kino_qoshish(Kino("Terminator", "Action", 107))
-#     kinoteatr.repertuar()
+#     def pul_qoshish(self, summa):
+#         self.balans += summa
+#         print(f"{self.ism}: {summa} so'm qo'shildi. Balans: {self.balans}")
     
-#     print("\n" + "=" * 50)
-#     print("28-29. O'YIN VA O'YINCHILAR")
-#     print("=" * 50)
-#     oyin = Oyin("Legends Battle")
-#     oyinchi1 = Oyinchi("Player1", 1, 0)
-#     oyinchi2 = Oyinchi("Player2", 1, 0)
-#     oyin.oyinchi_qoshish(oyinchi1)
-#     oyin.oyinchi_qoshish(oyinchi2)
+#     def __str__(self):
+#         return f"{self.ism} - Balans: {self.balans} so'm"
+
+
+# # 37. Sinf class
+# class Sinf:
+#     def __init__(self, nom):
+#         self.nom = nom
+#         self.fanlar = []
     
-#     oyinchi1.ball_qoshish(150)
-#     oyinchi2.ball_qoshish(80)
-#     oyin.reytinglar()
+#     def fan_qoshish(self, fan):
+#         self.fanlar.append(fan)
+#         print(f"{fan.nom} fani qo'shildi")
     
-#     print("\n" + "=" * 50)
-#     print("30. RESTORAN")
-#     print("=" * 50)
-#     restoran = Restoran("Osh Markazi")
-#     restoran.taom_qoshish("Osh", 25000)
-#     restoran.taom_qoshish("Lag'mon", 22000)
-#     restoran.taom_qoshish("Manti", 18000)
-#     restoran.menyu()
+#     def fanlar_royxati(self):
+#         print(f"\n{self.nom} sinfi fanlari:")
+#         for fan in self.fanlar:
+#             print(f"- {fan}")
+
+
+# # 38. Fan class
+# class Fan:
+#     def __init__(self, nom, oqituvchi):
+#         self.nom = nom
+#         self.oqituvchi = oqituvchi
+#     def __str__(self):
+#         return f"{self.nom} (O'qituvchi: {self.oqituvchi})"
+# # 39. Universitet class
+# class Universitet:
+#     def __init__(self, nom):
+#         self.nom = nom
+#         self.talabalar = []
+#         self.oqituvchilar = []
+    
+#     def talaba_qoshish(self, talaba):
+#         self.talabalar.append(talaba)
+    
+#     def oqituvchi_qoshish(self, oqituvchi):
+#         self.oqituvchilar.append(oqituvchi)
+    
+#     def info(self):
+#         print(f"\n{self.nom}")
+#         print(f"Talabalar soni: {len(self.talabalar)}")
+#         print(f"O'qituvchilar soni: {len(self.oqituvchilar)}")
+# 40
+# class Market:
+#     def init(self, nom):
+#         self.nom = nom
+#         self.mijozlar = []
+#         self.mahsulotlar = []
+#     def mijoz_qoshish(self, mijoz):
+#         self.mijozlar.append(mijoz)
+#     def mahsulot_qoshish(self, mahsulot):
+#         self.mahsulotlar.append(mahsulot)
+#     def info(self):
+#         return f"Market nomi - {self.nom}"
+# market = Market("Super Market")
+# print(market.info())
+# 41
+# class Teatr:
+#     def init(self, nom):
+#         self.nom = nom
+#         self.spektakllar = []
+    
+#     def spektakl_qoshish(self, spektakl):
+#         self.spektakllar.append(spektakl)
+#     def afisha(self):
+#         print(f"\n{self.nom} teatri afishasi:")
+#         print("-" * 50)
+#         for spektakl in self.spektakllar:
+#             print(spektakl)
+# print("\n>>> Teatr va Spektakl test:")
+# teatr = Teatr("Alisher Navoiy nomidagi")
+# teatr.spektakl_qoshish(Spektakl("Laylo va Majnun", "Navoiy", "19:00"))
+# teatr.spektakl_qoshish(Spektakl("Arslon", "Fitrat", "18:30"))
+# teatr.afisha()
+# 40
+# class Market:
+#     def init(self, nom):
+#         self.nom = nom
+#         self.mijozlar = []
+#         self.mahsulotlar = []
+#     def mijoz_qoshish(self, mijoz):
+#         self.mijozlar.append(mijoz)
+#     def mahsulot_qoshish(self, mahsulot):
+#         self.mahsulotlar.append(mahsulot)
+#     def info(self):
+#         print(f"\n{self.nom} marketi")
+#         print(f"Mahsulotlar: {len(self.mahsulotlar)} ta")
+#         print(f"Mijozlar: {len(self.mijozlar)} ta")
+# 41
+# class Teatr:
+#     def init(self, nom):
+#         self.nom = nom
+#         self.spektakllar = []
+#     def spektakl_qoshish(self, spektakl):
+#         self.spektakllar.append(spektakl)
+#     def afisha(self):
+#         print(f"\n{self.nom} teatri afishasi:")
+#         print("-" * 50)
+#         for spektakl in self.spektakllar:
+#             print(spektakl)
+# 42
+# class Spektakl:
+#     def init(self, nom, muallif, vaqt):
+#         self.nom = nom
+#         self.muallif = muallif
+#         self.vaqt = vaqt
+#     def str(self):
+#         return f"{self.nom} - {self.muallif} ({self.vaqt})"
+# class Qishloq:
+#     def init(self, nom):
+#         self.nom = nom
+#         self.uylar = []
+#     def uy_qoshish(self, uy):
+#         self.uylar.append(uy)
+#     def info(self):
+#         print(f"\n{self.nom} qishlog'i")
+#         print(f"Uylar soni: {len(self.uylar)}")
+# class Uy:
+#     def init(self, manzil, xonalar_soni):
+#         self.manzil = manzil
+#         self.xonalar_soni = xonalar_soni
+# 44
+# import time
+# class Bankomat:
+#     def __init__(self,bankamat):
+#         self.bankamat = bankamat
+#         self.card_akkaunt = 0
+#         h_p_q_s = []
+#         h_p_a_s = []
+#     def toldir(self,summa):
+#         s = f"Sizning hisobingizga {summa} - so'm qo'shildi va {self.card_akkaunt+summa} - so'm bor va sanasi\n   {time.localtime()}"
+#         self.h_p_q_s.append(s)
+# 45
+# class KitobDokoni:
+#     def init(self, nom):
+#         self.nom = nom
+#         self.kitoblar = []
+#     def kitob_qoshish(self, kitob):
+#         self.kitoblar.append(kitob)
+#     def katalog(self):
+#         print(f"\n{self.nom} katalogi:")
+#         for kitob in self.kitoblar:
+#             print(f"- {kitob}")
+# class Kitob:
+#     def init(self, nom, muallif, narx):
+#         self.nom = nom
+#         self.muallif = muallif
+#         self.narx = narx
+#     def str(self):
+#         return f"{self.nom} ({self.muallif}) - {self.narx} so'm"
+# 46
+# class Talaba:
+#     def init(self, ism, guruh):
+#         self.ism = ism
+#         self.guruh = guruh
+#         self.baholar = {}
+#     def baho_qoshish(self, fan, baho):
+#         if fan not in self.baholar:
+#             self.baholar[fan] = []
+#         self.baholar[fan].append(baho)
+#         print(f"{self.ism}ga {fan} fanidan {baho} baho qo'shildi")
+#     def baholarni_korish(self):
+#         print(f"\n{self.ism}ning baholari:")
+#         for fan, baholar in self.baholar.items():
+#             ortacha = sum(baholar) / len(baholar)
+#             print(f"{fan}: {baholar} (O'rtacha: {ortacha:.1f})")
+# 47
+# 48
+# 49
+# class Firma:
+#     def init(self, nom):
+#         self.nom = nom
+#         self.shartnomalar = []
+#     def shartnoma_qoshish(self, shartnoma):
+#         self.shartnomalar.append(shartnoma)
+#         print(f"Shartnoma qo'shildi: {shartnoma}")
+#     def shartnomalar_royxati(self):
+#         print(f"\n{self.nom} shartnomalari:")
+#         for i, shartnoma in enumerate(self.shartnomalar, 1):
+#             print(f"{i}. {shartnoma}")
+# class Shartnoma:
+#     def init(self, raqam, summa, muddat):
+#         self.raqam = raqam
+#         self.summa = summa
+#         self.muddat = muddat
+#     def str(self):
+#         return f"Shartnoma #{self.raqam} - {self.summa} so'm ({self.muddat})"
+# 50
+# class Loyiha:
+#     def init(self, nom, maqsad):
+#         self.nom = nom
+#         self.maqsad = maqsad
+#         self.ishtirokchilar = []
+#     def ishtirokchi_qoshish(self, ishtirokchi):
+#         self.ishtirokchilar.append(ishtirokchi)
+#     def info(self):
+#         print(f"\nLoyiha: {self.nom}")
+#         print(f"Maqsad: {self.maqsad}")
+#         print(f"Ishtirokchilar soni: {len(self.ishtirokchilar)}")
+#         print("Ishtirokchilar:")
+#         for ishtirokchi in self.ishtirokchilar:
+#             print(f"- {ishtirokchi}")
+# class Ishtirokchi:
+#     def init(self, ism, rol):
+#         self.ism = ism
+#         self.rol = rol
+#     def str(self):
+# #         return f"{self.ism} ({self.rol})"
+# #                                                                7.11.2025
+# class Avto:
+#     def __init__(self,madel,yil):
+#         self.madel = madel
+#         self.yil = yil
+#     def get_info(self):
+#         return f"Madeli - {self.madel} \n Yili - {self.yil}"
+    
+# class Mashina(Avto):
+#     def __init__(self, madel, yil, rangi, probegi):
+#         super().__init__(madel, yil)
+#         self.rangi = rangi
+#         self.probegi = probegi
+#     def info(self):
+#         return f"Modeli - {self.madel}\nyili - {self.yil}\nrangi - {self.rangi}\nprobegi - {self.probegi}"
+# car = Mashina("Malibu",2025,"Qora",1200)
+# print(car.info())
+# 1
+# class Avto:
+#     def __init__(self,madel,yil):
+#         self.madel = madel
+#         self.yil = yil
+#     def get_info(self):
+#         return f"Madel-{self.madel}\nyil-{self.yil}"
+# class Mersedenz(Avto):
+#     def __init__(self, madel, yil,probeg, rang):
+#         super().__init__(madel, yil)
+#         self.probeg = probeg
+#         self.rang = rang
+#     def info(self):
+#         return f"Madel - {self.madel}\nYili - {self.yil}\nProbegi - {self.probeg}km\nRangi - {self.rang}"
+# car = Mersedenz("Cobalt",2025,1000,"Qora")
+# print(car.info())
+# 2
+# class Ota:
+#     def __init__(self,yosh,ism):
+#         self.yosh = yosh
+#         self.ism = ism
+#     def info(self):
+#         return f"Ismi - {self.ism}\nYoshi - {self.yosh}"
+# class Bola(Ota):
+#     def __init__(self, yosh, ism,maktab_nomi):
+#         super().__init__(yosh, ism)
+#         self.maktab_nomi = maktab_nomi
+#     def get_info(self):
+#         return f"Ismi - {self.ism}\nYoshi - {self.yosh}\nMaktab nomi - {self.maktab_nomi}"
+# boy = Bola("Aslbek",11,"To'lqin FM")
+# print(boy.get_info())
+# 3
