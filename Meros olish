@@ -1,0 +1,1250 @@
+# 1
+# class Avto:
+#     def __init__(self,madel,yil):
+#         self.madel = madel
+#         self.yil = yil
+#     def get_info(self):
+#         return f"Madel-{self.madel}\nyil-{self.yil}"
+# class Mersedenz(Avto):
+#     def __init__(self, madel, yil,probeg, rang):
+#         super().__init__(madel, yil)
+#         self.probeg = probeg
+#         self.rang = rang
+#     def info(self):
+#         return f"Madel - {self.madel}\nYili - {self.yil}\nProbegi - {self.probeg}km\nRangi - {self.rang}"
+# car = Mersedenz("Cobalt",2025,1000,"Qora")
+# print(car.info())
+# 2
+# class Ota:
+#     def __init__(self,yosh,ism):
+#         self.yosh = yosh
+#         self.ism = ism
+#     def info(self):
+#         return f"Ismi - {self.ism}\nYoshi - {self.yosh}"
+# class Bola(Ota):
+#     def __init__(self, yosh, ism,maktab_nomi):
+#         super().__init__(yosh, ism)
+#         self.maktab_nomi = maktab_nomi
+#     def get_info(self):
+#         return f"Ismi - {self.ism}\nYoshi - {self.yosh}\nMaktab nomi - {self.maktab_nomi}"
+# boy = Bola("Aslbek",11,"To'lqin FM")
+# print(boy.get_i
+# 3
+# class Hayvon:
+#     def __init__(self,turi):
+#         self.turi = turi
+#     def info(self):
+#         return f"aAyvon turi - {self.turi}"
+
+# class It(Hayvon):
+#     def __init__(self, turi,yoshi):
+#         super().__init__(turi)
+#         self.yoshi = yoshi
+#     def get(self):
+#         return f"It yoshi {self.yoshi} va u {self.turi} ga mavjud"
+    
+# a = It("Sut emizuvchilar",10)
+# print(a.get())
+# class Mushuk(Hayvon):
+#     def __init__(self, turi,yoshi):
+#         super().__init__(turi)
+#         self.yoshi = yoshi
+#     def get(self):
+#         return f"Mushuk yoshi {self.yoshi} va u {self.turi} turiga mavjud"
+# a = Mushuk("sutemizuvchilar",12)
+# print(a.get())
+# 4
+# class Avto:
+#     def __init__(self, marka, model, yil):
+#         self.marka = marka
+#         self.model = model
+#         self.yil = yil
+    
+#     def info(self):
+#         print(f"Avto: {self.marka} {self.model}, Yil: {self.yil}")
+
+
+# class ElektroAvto(Avto):
+#     def __init__(self, marka, model, yil, batareya_quvvati):
+#         super().__init__(marka, model, yil)
+#         self.batareya_quvvati = batareya_quvvati
+    
+#     def info(self):
+#         print(f"Elektro avto: {self.marka} {self.model}, Yil: {self.yil}")
+#         print(f"Batareya quvvati: {self.batareya_quvvati} kWh")
+# avto1 = Avto("Toyota", "Camry", 2020)
+# avto1.info()
+# print()
+# elektro1 = ElektroAvto("Tesla", "Model 3", 2023, 75)
+# elektro1.info()
+# 5
+# class Talaba:
+#     def __init__(self, ism, familiya, id_raqam):
+#         self.ism = ism
+#         self.familiya = familiya
+#         self.id_raqam = id_raqam
+    
+#     def tanishish(self):
+#         print(f"Men {self.ism} {self.familiya}, ID: {self.id_raqam}")
+
+
+# class Bakalavr(Talaba):
+#     def __init__(self, ism, familiya, id_raqam, kurs):
+#         super().__init__(ism, familiya, id_raqam)
+#         self.kurs = kurs
+#         self.daraja = "Bakalavr"
+    
+#     def tanishish(self):
+#         super().tanishish()
+#         print(f"Daraja: {self.daraja}, {self.kurs}-kurs talabasi")
+
+
+# class Magistr(Talaba):
+#     def __init__(self, ism, familiya, id_raqam, ilmiy_ish):
+#         super().__init__(ism, familiya, id_raqam)
+#         self.ilmiy_ish = ilmiy_ish
+#         self.daraja = "Magistr"
+    
+#     def tanishish(self):
+#         super().tanishish()
+#         print(f"Daraja: {self.daraja}")
+#         print(f"Ilmiy ish mavzusi: {self.ilmiy_ish}")
+# bakalavr1 = Bakalavr("Ali", "Valiyev", "B001", 3)
+# bakalavr1.tanishish()
+# print()
+# magistr1 = Magistr("Dilfuza", "Karimova", "M002", "Sun'iy intellekt")
+# magistr1.tanishish()
+# 6
+# class Ustoz:
+#     def __init__(self, ism, familiya, tajriba):
+#         self.ism = ism
+#         self.familiya = familiya
+#         self.tajriba = tajriba
+    
+#     def dars_berish(self):
+#         print(f"{self.ism} {self.familiya} dars bermoqda...")
+    
+#     def malumot(self):
+#         print(f"Ustoz: {self.ism} {self.familiya}")
+#         print(f"Tajriba: {self.tajriba} yil")
+
+
+# class InformatikaUstoz(Ustoz):
+#     def __init__(self, ism, familiya, tajriba, dasturlash_tillari):
+#         super().__init__(ism, familiya, tajriba)
+#         self.dasturlash_tillari = dasturlash_tillari
+    
+#     def dars_berish(self):
+#         super().dars_berish()
+#         print(f"Dasturlash tillari: {', '.join(self.dasturlash_tillari)}")
+    
+#     def kod_yozish(self):
+#         print(f"{self.ism} kod yozmoqda va o'qitmoqda...")
+# info_ustoz = InformatikaUstoz("Bobur", "Tursunov", 5, ["Python", "Java", "C++"])
+# info_ustoz.malumot()
+# print()
+# info_ustoz.dars_berish()
+# info_ustoz.kod_yozish()
+# 7
+# class Texnika:
+#     def __init__(self, nomi):
+#         self.nomi = nomi
+#     def add_info(self):
+#         return f"Texnika nomi - {self.nomi}"
+# class Kompyuter(Texnika):
+#     def __init__(self, nomi,malumotlari):
+#         super().__init__(nomi)
+#         self.malumotlari = malumotlari
+#     def get_info(self):
+#         return f"Kompyuter nomi: {self.nomi}\nKompyuter malumotlari: {self.malumotlari}"
+# q = Kompyuter("ACER","Xotirasi - 512/8Gb , Ekrani - 1080")
+# print(q.get_info())
+# 17.11.2025
+#8
+# class Shaxs:
+#     def __init__(self, ism, yosh):
+#         self.ism = ism
+#         self.yosh = yosh
+
+#     def info(self):
+#         return f"Ism: {self.ism}\nYosh: {self.yosh}"
+
+# class Farzand(Shaxs):
+#     def __init__(self, ism, yosh, maktab):
+#         super().__init__(ism, yosh)
+#         self.maktab = maktab
+
+#     def info(self):
+#         parent_info = super().info()   
+#         return parent_info + f"\nMaktab: {self.maktab}" 
+
+# f = Farzand("Olim", 12, "7-son maktab")
+# print(f.info())
+# 9
+# class Oqituvchi(Shaxs):
+#     def __init__(self, ism, yosh, fan, tajriba):
+#         super().__init__(ism, yosh)
+#         self.fan = fan
+#         self.tajriba = tajriba
+#     def info(self):
+#         parent = super().info()
+#         return parent + f"\nFan: {self.fan}\nTajriba: {self.tajriba} yil"
+# oq = Oqituvchi("Anvar", 34, "Matematika", 10)
+# print(oq.info())
+# print()
+# 10
+# class Mashina:
+#     def __init__(self, marka, model, yil):
+#         self.marka = marka
+#         self.model = model
+#         self.yil = yil
+#     def info(self):
+#         return f"{self.marka} {self.model}, yil: {self.yil}"
+# class YukMashina(Mashina):
+#     def __init__(self, marka, model, yil, yuk_kuch):
+#         super().__init__(marka, model, yil)
+#         self.yuk_kuch = yuk_kuch
+#     def info(self):
+#         return super().info() + f"\nYuk sig'imi: {self.yuk_kuch} t"
+# yuk = YukMashina("Kamaz", "5460", 2018, 10)
+# print(yuk.info())
+# print()
+# 11
+# class Uchuvchi:
+#     def __init__(self, ism, soat):
+#         self.ism = ism
+#         self.soat = soat
+#     def info(self):
+#         return f"Uchuvchi: {self.ism}\nSoatlar: {self.soat}"
+# class HarbiyUchuvchi(Uchuvchi):
+#     def __init__(self, ism, soat, birlik, daraja):
+#         super().__init__(ism, soat)
+#         self.birdlik = birlik
+#         self.daraja = daraja
+#     def info(self):
+#         return super().info() + f"\nBirlik: {self.birdlik}\nDaraja: {self.daraja}"
+# hu = HarbiyUchuvchi("Javlon", 120, "129-harbiy", "Kapitan")
+# print(hu.info())
+# print()
+# 12
+# class Kitob:
+#     def __init__(self, nom, muallif, bet_soni):
+#         self.nom = nom
+#         self.muallif = muallif
+#         self.bet_soni = bet_soni
+#     def info(self):
+#         return f"Kitob: {self.nom} - {self.muallif}, {self.bet_soni} bet"
+# class Darslik(Kitob):
+#     def __init__(self, nom, muallif, bet_soni, fan, sinf):
+#         super().__init__(nom, muallif, bet_soni)
+#         self.fan = fan
+#         self.sinf = sinf
+#     def info(self):
+#         return super().info() + f"\nFan: {self.fan}\nSinf: {self.sinf}"
+# d = Darslik("Matematika 6", "X. Karimov", 200, "Matematika", 6)
+# print(d.info())
+# print()
+# 13
+# class Hayvon:
+#     def __init__(self, turi):
+#         self.turi = turi
+#     def ovoz(self):
+#         return "Noma'lum ovoz"
+# class It(Hayvon):
+#     def ovoz(self):
+#         return "Vov-vov!"
+# class Mushuk(Hayvon):
+#     def ovoz(self):
+#         return "Miyav!"
+# it = It("It")
+# m = Mushuk("Mushuk")
+# print(it.turi, "-", it.ovoz())
+# print(m.turi, "-", m.ovoz())
+# print()
+# 14
+# class Qurilma:
+#     def __init__(self, nom, model):
+#         self.nom = nom
+#         self.model = model
+#     def info(self):
+#         return f"{self.nom} {self.model}"
+# class Telefon(Qurilma):
+#     def __init__(self, nom, model, sim_soni):
+#         super().__init__(nom, model)
+#         self.sim_soni = sim_soni
+#     def info(self):
+#         return super().info() + f"\nSIM: {self.sim_soni}"
+# class Noutbuk(Qurilma):
+#     def __init__(self, nom, model, batareya):
+#         super().__init__(nom, model)
+#         self.batareya = batareya 
+#     def info(self):
+#         return super().info() + f"\nBatareya: {self.batareya}"
+# tel = Telefon("Samsung", "A34", 1)
+# nb = Noutbuk("Dell", "XPS", "8 soat")
+# print(tel.info())
+# print(nb.info())
+# print()
+# 15
+# class Kompaniya:
+#     def __init__(self, nom, manzil):
+#         self.nom = nom
+#         self.manzil = manzil
+#     def info(self):
+#         return f"Kompaniya: {self.nom}, Manzil: {self.manzil}"
+# class Ishchi(Kompaniya):
+#     def __init__(self, nom, manzil, ism, lavozim):
+#         super().__init__(nom, manzil)
+#         self.ism = ism
+#         self.lavozim = lavozim
+#     def info(self):
+#         return super().info() + f"\nIshchi: {self.ism}, Lavozim: {self.lavozim}"
+# ish = Ishchi("TechCo", "Toshkent", "Sardor", "Dasturchi")
+# print(ish.info())
+# print()
+# 16 + 21
+# class Ota:
+#     def __init__(self, ism, yosh, kasb):
+#         self.ism = ism
+#         self.yosh = yosh
+#         self.kasb = kasb
+#     def malumot(self):
+#         return f"Ota: {self.ism}\nYosh: {self.yosh}\nKasb: {self.kasb}"
+# class Bola(Ota):
+#     def __init__(self, ism, yosh, kasb, maktab, sevimli_oyin):
+#         super().__init__(ism, yosh, kasb)
+#         self.maktab = maktab
+#         self.sevimli_oyin = sevimli_oyin
+#     def malumot(self):
+#         parent = super().malumot()
+#         return parent + f"\nMaktab: {self.maktab}\nSevimli o'yin: {self.sevimli_oyin}"
+# b = Bola("Rustam", 12, "O'qituvchi", "11-maktab", "Futbol")
+# print(b.malumot())
+# print()
+# # 17
+# class Transport:
+#     def __init__(self, nomi, tezlik):
+#         self.nomi = nomi
+#         self.tezlik = tezlik
+#     def info(self):
+#         return f"Transport: {self.nomi}, Tezlik: {self.tezlik} km/h"
+# class Avtobus(Transport):
+#     def __init__(self, nomi, tezlik, otiruvchilar):
+#         super().__init__(nomi, tezlik)
+#         self.otiruvchilar = otiruvchilar
+#     def info(self):
+#         return super().info() + f"\nOtiruvchilar: {self.otiruvchilar}"
+# class Poyezd(Transport):
+#     def __init__(self, nomi, tezlik, vagun_soni):
+#         super().__init__(nomi, tezlik)
+#         self.vagun_soni = vagun_soni
+#     def info(self):
+#         return super().info() + f"\nVagunlar: {self.vagun_soni}"
+# a = Avtobus("Isuzu", 80, 40)
+# p = Poyezd("Afrosiyob", 220, 8)
+# print(a.info())
+# print(p.info())
+# print()
+# 18
+# class Talaba(Shaxs):
+#     def __init__(self, ism, yosh, id_raqam, kurs):
+#         super().__init__(ism, yosh)
+#         self.id_raqam = id_raqam
+#         self.kurs = kurs
+#     def info(self):
+#         return super().info() + f"\nID: {self.id_raqam}\nKurs: {self.kurs}"
+# t = Talaba("Nilufar", 19, "T100", 2)
+# print(t.info())
+# print(oq.info()) 
+# print()
+# 20
+# class Bino:
+#     def __init__(self, manzil, qavatlar_soni, maydoni):
+#         self.manzil = manzil
+#         self.qavatlar_soni = qavatlar_soni
+#         self.maydoni = maydoni
+    
+#     def malumot(self):
+#         print(f"Bino manzili: {self.manzil}")
+#         print(f"Qavatlar soni: {self.qavatlar_soni}")
+#         print(f"Maydoni: {self.maydoni} kv.m")
+    
+#     def qavat_balandligi(self, balandlik=3):
+#         """Binoning umumiy balandligini hisoblash"""
+#         return self.qavatlar_soni * balandlik
+
+
+# # Hosila (farzand) klass - Uy (Binodan meros oladi)
+# class Uy(Bino):
+#     def __init__(self, manzil, qavatlar_soni, maydoni, xonalar_soni, hovli_maydoni):
+#         # Ota klassning __init__ metodini chaqirish
+#         super().__init__(manzil, qavatlar_soni, maydoni)
+#         # Yangi atributlar
+#         self.xonalar_soni = xonalar_soni
+#         self.hovli_maydoni = hovli_maydoni
+    
+#     # Yangi metod - faqat Uy klassida mavjud
+#     def to_liq_malumot(self):
+#         """Uy haqida to'liq ma'lumot"""
+#         print("=" * 40)
+#         print("UY HAQIDA TO'LIQ MA'LUMOT:")
+#         print("=" * 40)
+#         self.malumot()  # Ota klassdan meros olgan metod
+#         print(f"Xonalar soni: {self.xonalar_soni}")
+#         print(f"Hovli maydoni: {self.hovli_maydoni} kv.m")
+#         print(f"Umumiy maydon (uy + hovli): {self.maydoni + self.hovli_maydoni} kv.m")
+#         print("=" * 40)
+    
+#     # Yangi metod - xona hajmini hisoblash
+#     def xona_oʻrtacha_maydoni(self):
+#         """Bir xonaning o'rtacha maydonini hisoblash"""
+#         if self.xonalar_soni > 0:
+#             return round(self.maydoni / self.xonalar_soni, 2)
+#         return 0
+    
+#     # Yangi metod - uy turi
+#     def uy_turi(self):
+#         """Xonalar soniga qarab uy turini aniqlash"""
+#         if self.xonalar_soni <= 2:
+#             return "Kichik uy"
+#         elif self.xonalar_soni <= 4:
+#             return "O'rtacha uy"
+#         else:
+#             return "Katta uy"
+
+
+# # Dasturdan foydalanish namunasi
+# print("BINO KLASSI:")
+# print("-" * 40)
+# bino1 = Bino("Toshkent, Chilonzor", 5, 1200)
+# bino1.malumot()
+# print(f"Bino balandligi: {bino1.qavat_balandligi()} metr")
+
+# print("\n\nUY KLASSI (Binodan meros olgan):")
+# print("-" * 40)
+# uy1 = Uy("Toshkent, Yunusobod", 2, 150, 5, 200)
+
+# # Ota klassdan meros olgan metodlardan foydalanish
+# print("\n1. Oddiy ma'lumot (ota klassdan):")
+# uy1.malumot()
+
+# # Yangi qo'shilgan metodlardan foydalanish
+# print("\n2. To'liq ma'lumot (yangi metod):")
+# uy1.to_liq_malumot()
+
+# print("\n3. Qo'shimcha ma'lumotlar:")
+# print(f"Bir xonaning o'rtacha maydoni: {uy1.xona_oʻrtacha_maydoni()} kv.m")
+# print(f"Uy turi: {uy1.uy_turi()}")
+# print(f"Uy balandligi: {uy1.qavat_balandligi()} metr")
+
+# # Yana bir uy yaratish
+# print("\n\n" + "=" * 40)
+# uy2 = Uy("Samarqand, Registon", 1, 80, 3, 100)
+# uy2.to_liq_malumot()
+# print(f"Bir xonaning o'rtacha maydoni: {uy2.xona_oʻrtacha_maydoni()} kv.m")
+# print(f"Uy turi: {uy2.uy_turi()}")
+# # 20
+# class Bino:
+#     def __init__(self, nomi, qavatlar_soni, maydoni):
+#         self.nomi = nomi
+#         self.qavatlar_soni = qavatlar_soni
+#         self.maydoni = maydoni
+#         self.lokatsiya = None  # Lokatsiya boshida bo'sh
+    
+#     def lokatsiya_belgilash(self, shahar, tuman, kocha, uy_raqami):
+#         """Binoning lokatsiyasini belgilash"""
+#         self.lokatsiya = {
+#             'shahar': shahar,
+#             'tuman': tuman,
+#             'kocha': kocha,
+#             'uy_raqami': uy_raqami
+#         }
+#         print(f"✓ {self.nomi} uchun lokatsiya belgilandi")
+    
+#     def lokatsiya_malumot(self):
+#         """Lokatsiya haqida ma'lumot"""
+#         if self.lokatsiya:
+#             print(f"📍 Manzil: {self.lokatsiya['shahar']}, {self.lokatsiya['tuman']}")
+#             print(f"   Ko'cha: {self.lokatsiya['kocha']}, {self.lokatsiya['uy_raqami']}")
+#         else:
+#             print("⚠ Lokatsiya hali belgilanmagan")
+    
+#     def malumot(self):
+#         """Bino haqida asosiy ma'lumot"""
+#         print(f"\n{'='*50}")
+#         print(f"Bino nomi: {self.nomi}")
+#         print(f"Qavatlar soni: {self.qavatlar_soni}")
+#         print(f"Maydoni: {self.maydoni} kv.m")
+#         self.lokatsiya_malumot()
+#         print(f"{'='*50}")
+    
+#     def qavat_balandligi(self, balandlik=3):
+#         """Binoning umumiy balandligini hisoblash"""
+#         return self.qavatlar_soni * balandlik
+
+
+# # Hosila (farzand) klass - Uy (Binodan meros oladi)
+# class Uy(Bino):
+#     def __init__(self, nomi, qavatlar_soni, maydoni, xonalar_soni, hovli_maydoni):
+#         # Ota klassning __init__ metodini chaqirish
+#         super().__init__(nomi, qavatlar_soni, maydoni)
+#         # Yangi atributlar
+#         self.xonalar_soni = xonalar_soni
+#         self.hovli_maydoni = hovli_maydoni
+#         self.yaqin_joylar = []  # Yaqin atrofdagi joylar
+    
+#     def yaqin_joylar_qoshish(self, joy_nomi, masofa):
+#         """Uy yaqinidagi joylarni qo'shish (maktab, do'kon, park)"""
+#         self.yaqin_joylar.append({
+#             'joy': joy_nomi,
+#             'masofa': masofa
+#         })
+#         print(f"✓ Yaqin joy qo'shildi: {joy_nomi} ({masofa} m)")
+    
+#     def yaqin_joylar_malumot(self):
+#         """Yaqin joylar haqida ma'lumot"""
+#         if self.yaqin_joylar:
+#             print(f"\n📌 Yaqin atrofdagi joylar:")
+#             for joy in self.yaqin_joylar:
+#                 print(f"   • {joy['joy']} - {joy['masofa']} metr")
+#         else:
+#             print("\n⚠ Yaqin joylar hali qo'shilmagan")
+    
+#     def to_liq_malumot(self):
+#         """Uy haqida to'liq ma'lumot"""
+#         print("\n" + "🏠 " * 25)
+#         print("UY HAQIDA TO'LIQ MA'LUMOT:")
+#         print("🏠 " * 25)
+#         print(f"\nUy nomi: {self.nomi}")
+#         print(f"Qavatlar soni: {self.qavatlar_soni}")
+#         print(f"Uy maydoni: {self.maydoni} kv.m")
+#         print(f"Xonalar soni: {self.xonalar_soni}")
+#         print(f"Hovli maydoni: {self.hovli_maydoni} kv.m")
+#         print(f"Umumiy maydon: {self.maydoni + self.hovli_maydoni} kv.m")
+#         print(f"Uy balandligi: {self.qavat_balandligi()} metr")
+        
+#         # Lokatsiya ma'lumoti
+#         print(f"\n{'─'*50}")
+#         self.lokatsiya_malumot()
+        
+#         # Yaqin joylar
+#         self.yaqin_joylar_malumot()
+        
+#         # Qo'shimcha tahlil
+#         print(f"\n{'─'*50}")
+#         print(f"📊 Tahlil:")
+#         print(f"   Bir xonaga o'rtacha: {self.xona_oʻrtacha_maydoni()} kv.m")
+#         print(f"   Uy kategoriyasi: {self.uy_turi()}")
+#         print("🏠 " * 25)
+    
+#     def xona_oʻrtacha_maydoni(self):
+#         """Bir xonaning o'rtacha maydonini hisoblash"""
+#         if self.xonalar_soni > 0:
+#             return round(self.maydoni / self.xonalar_soni, 2)
+#         return 0
+    
+#     def uy_turi(self):
+#         """Xonalar soniga qarab uy turini aniqlash"""
+#         if self.xonalar_soni <= 2:
+#             return "Kichik uy 🏡"
+#         elif self.xonalar_soni <= 4:
+#             return "O'rtacha uy 🏘️"
+#         else:
+#             return "Katta uy 🏰"
+
+
+# # ============================================
+# # DASTURDAN FOYDALANISH NAMUNASI
+# # ============================================
+
+# print("\n" + "="*60)
+# print(" " * 15 + "BINO VA UY TIZIMI")
+# print("="*60)
+
+# # 1. BINO yaratish
+# print("\n📋 1. BINO YARATISH VA LOKATSIYA BELGILASH:")
+# print("-"*60)
+# bino1 = Bino("Biznes Markaz", 10, 5000)
+# bino1.lokatsiya_belgilash("Toshkent", "Chilonzor", "Bunyodkor ko'chasi", "25A")
+# bino1.malumot()
+
+# # 2. UY yaratish
+# print("\n\n📋 2. UY YARATISH VA LOKATSIYA BELGILASH:")
+# print("-"*60)
+# uy1 = Uy("Oilaviy uy", 2, 150, 5, 200)
+# uy1.lokatsiya_belgilash("Toshkent", "Yunusobod", "Amir Temur ko'chasi", "18")
+
+# # Yaqin joylarni qo'shish
+# print("\n🗺️ Yaqin joylarni qo'shish:")
+# uy1.yaqin_joylar_qoshish("100-maktab", 300)
+# uy1.yaqin_joylar_qoshish("Korzinka do'koni", 150)
+# uy1.yaqin_joylar_qoshish("Yoshlik bog'i", 500)
+# uy1.yaqin_joylar_qoshish("Poliklinika", 400)
+
+# # To'liq ma'lumot
+# uy1.to_liq_malumot()
+
+# # 3. Yana bir uy
+# print("\n\n📋 3. IKKINCHI UY:")
+# print("-"*60)
+# uy2 = Uy("Qishloq uyi", 1, 80, 3, 300)
+# uy2.lokatsiya_belgilash("Samarqand", "Registon tumani", "Bobur ko'chasi", "7")
+# uy2.yaqin_joylar_qoshish("Dehqon bozori", 200)
+# uy2.yaqin_joylar_qoshish("Masjid", 100)
+# uy2.to_liq_malumot()
+
+# print("\n" + "="*60)
+# print(" " * 20 + "DASTUR TUGADI ✓")
+# print("="*60)
+# 19
+# class Maxsulot:
+    # def __init__(self, nom, narx, kategoriya):
+        # self.nom = nom
+#         self.narx = narx
+#         self.kategoriya = kategoriya
+#     def info(self):
+#         return f"{self.nom} - {self.narx} so'm ({self.kategoriya})"
+# class Meva(Maxsulot):
+#     def __init__(self, nom, narx, kategoriya, rang, tat):
+#         super().__init__(nom, narx, kategoriya)
+#         self.rang = rang
+#         self.tat = tat
+#     def info(self):
+#         return super().info() + f"\nRang: {self.rang}\nTa'm: {self.tat}"
+# mewa = Meva("Olma", 5000, "Meva", "Qizil", "Shirin")
+# print(mewa.info())
+# print()
+# 20
+# class Bino:
+#     def __init__(self, nomi, qavatlar_soni, maydoni):
+#         self.nomi = nomi
+#         self.qavatlar_soni = qavatlar_soni
+#         self.maydoni = maydoni
+#     def malumot(self):
+#         print(f"Bino nomi: {self.nomi}")
+#         print(f"Qavatlar soni: {self.qavatlar_soni}")
+#         print(f"Maydoni: {self.maydoni} kv.m")
+#     def qavat_balandligi(self, balandlik=3):
+#         """Binoning umumiy balandligini hisoblash"""
+#         return self.qavatlar_soni * balandlik
+# class Uy(Bino):
+#     def __init__(self, nomi, qavatlar_soni, maydoni, xonalar_soni, hovli_maydoni):
+#         super().__init__(nomi, qavatlar_soni, maydoni)
+#         self.xonalar_soni = xonalar_soni
+#         self.hovli_maydoni = hovli_maydoni    
+#     def to_liq_malumot(self):
+#         """Uy haqida to'liq ma'lumot"""
+#         print("=" * 40)
+#         print("UY HAQIDA TO'LIQ MA'LUMOT:")
+#         print("=" * 40)
+#         self.malumot() 
+#         print(f"Xonalar soni: {self.xonalar_soni}")
+#         print(f"Hovli maydoni: {self.hovli_maydoni} kv.m")
+#         print(f"Umumiy maydon (uy + hovli): {self.maydoni + self.hovli_maydoni} kv.m")
+#         print("=" * 40)
+#     def xona_oʻrtacha_maydoni(self):
+#         """Bir xonaning o'rtacha maydonini hisoblash"""
+#         if self.xonalar_soni > 0:
+#             return round(self.maydoni / self.xonalar_soni, 2)
+#         return 0
+#     def uy_turi(self):
+#         """Xonalar soniga qarab uy turini aniqlash"""
+#         if self.xonalar_soni <= 2:
+#             return "Kichik uy"
+#         elif self.xonalar_soni <= 4:
+#             return "O'rtacha uy"
+#         else:
+#             return "Katta uy"
+# print("BINO KLASSI:")
+# print("-" * 40)
+# bino1 = Bino("Toshkent, Chilonzor", 5, 1200)
+# bino1.malumot()
+# print(f"Bino balandligi: {bino1.qavat_balandligi()} metr")
+# print("\n\nUY KLASSI (Binodan meros olgan):")
+# print("-" * 40)
+# uy1 = Uy("Toshkent, Yunusobod", 2, 150, 5, 200)
+# print("\n1. Oddiy ma'lumot (ota klassdan):")
+# uy1.malumot()
+# print("\n2. To'liq ma'lumot (yangi metod):")
+# uy1.to_liq_malumot()
+# print("\n3. Qo'shimcha ma'lumotlar:")
+# print(f"Bir xonaning o'rtacha maydoni: {uy1.xona_oʻrtacha_maydoni()} kv.m")
+# print(f"Uy turi: {uy1.uy_turi()}")
+# print(f"Uy balandligi: {uy1.qavat_balandligi()} metr")
+# print("\n\n" + "=" * 40)
+# uy2 = Uy("Samarqand, Registon", 1, 80, 3, 100)
+# uy2.to_liq_malumot()
+# print(f"Bir xonaning o'rtacha maydoni: {uy2.xona_oʻrtacha_maydoni()} kv.m")
+# print(f"Uy turi: {uy2.uy_turi()}")
+# 21
+# class Ota:
+#     def __init__(self, ism, yosh, kasb):
+#         self.ism = ism
+#         self.yosh = yosh
+#         self.kasb = kasb
+#     def malumot(self):
+#         return f"Ota: {self.ism}\nYosh: {self.yosh}\nKasb: {self.kasb}"
+# class Bola(Ota):
+#     def __init__(self, ism, yosh, kasb, maktab, sevimli_oyin):
+#         super().__init__(ism, yosh, kasb)
+#         self.maktab = maktab
+#         self.sevimli_oyin = sevimli_oyin
+#     def malumot(self):
+#         parent = super().malumot()
+#         return parent + f"\nMaktab: {self.maktab}\nSevimli o'yin: {self.sevimli_oyin}"
+# b = Bola("Siroj", 35, "O'qituvchi", "11-maktab", "Futbol")
+# print(b.malumot())
+# 22
+# class Kitob:
+#     def __init__(self, nom, muallif, bet_soni):
+#         self.nom = nom
+#         self.muallif = muallif
+#         self.bet_soni = bet_soni
+#     def info(self):
+#         return f"Kitob: {self.nom} - {self.muallif}, {self.bet_soni} bet"
+# class ElektronKitob(Kitob):
+#     def __init__(self, nom, muallif, bet_soni, fayl_olchami, format):
+#         super().__init__(nom, muallif, bet_soni)
+#         self.fayl_olchami = fayl_olchami
+#         self.format = format
+#     def info(self):
+#         return super().info() + f"\nFayl o'lchami: {self.fayl_olchami} MB\nFormat: {self.format}"
+# ek = ElektronKitob("Python Dasturlash", "J. Zelle", 300, 5, "PDF")
+# print(ek.info())
+# 23
+# class Mashina:
+#     def __init__(self, marka, model, yil):
+#         self.marka = marka
+#         self.model = model
+#         self.yil = yil
+#     def info(self):
+#         return f"{self.marka} {self.model}, yil: {self.yil}"
+# class ElektroAvto(Mashina):
+#     def __init__(self, marka, model, yil, batareya_kap):
+#         super().__init__(marka, model, yil)
+#         self.batareya_kap = batareya_kap
+#     def info(self):
+#         return super().info() + f"\nBatareya sig'imi: {self.batareya_kap} kWh"
+# ea = ElektroAvto("Tesla", "Model S", 2022, 100)
+# print(ea.info())
+# 24 
+# class Ota:
+#     def hisoblash(self, a, b):
+#         return a + b
+# class Bola(Ota):
+#     def hisoblash(self, a, b):
+#         return a * b
+# o = Ota()
+# b = Bola()
+# print("Ota klass yig'indi:", o.hisoblash(5, 3))
+# print("Bola klass ko'paytma:", b.hisoblash(5, 3))
+# 25
+# class Hayvon:
+#     def __init__(self, turi):
+#         self.turi = turi
+#     def ovoz(self):
+#         return "Noma'lum ovoz"
+# class Qush(Hayvon):
+#     def uchish(self):
+#         return f"{self.turi} uchmoqda!"
+# q = Qush("Qarg'a")
+# print(q.turi, "-", q.uchish())
+# print(q.turi, "-", q.ovoz())
+# 26
+# class Ustoz:
+#     def __init__(self, ism, familiya, tajriba):
+#         self.ism = ism
+#         self.familiya = familiya
+#         self.tajriba = tajriba
+#     def dars_berish(self):
+#         print(f"{self.ism} dars bermoqda...")
+#     def malumot(self):
+#         print(f"Ustoz: {self.ism} {self.familiya}\nTajriba: {self.tajriba} yil")
+# class Maktab:
+#     def __init__(self, nomi, manzili):
+#         self.nomi = nomi
+#         self.manzili = manzili
+#     def maktab_malumot(self):
+#         print(f"Maktab nomi: {self.nomi}\nManzili: {self.manzili}")
+# class Sinf(Maktab, Ustoz):
+#     def __init__(self, maktab_nomi, maktab_manzili, ism, familiya, tajriba, sinf_nomeri):
+#         Maktab.__init__(self, maktab_nomi, maktab_manzili)
+#         Ustoz.__init__(self, ism, familiya, tajriba)  
+#         self.sinf_nomeri = sinf_nomeri
+#     def sinf_malumot(self):
+#         self.maktab_malumot()
+#         self.malumot()
+#         print(f"Sinf nomeri: {self.sinf_nomeri}")
+# s = Sinf("Toshkent maktabi", "Toshkent, Chilonzor", "Ali", "Valiyev", 10, "5-A")
+# s.sinf_malumot()
+# 27
+# class Avto:
+#     def __init__(self, marka, model, yil):
+#         self.marka = marka
+#         self.model = model
+#         self.yil = yil
+#     def info(self):
+#         return f"{self.marka} {self.model}, yil: {self.yil}"
+# class Mercedes(Avto):
+#     def info(self):
+#         return super().info() + "\nBrend: Mercedes-Benz"
+# class Chevrolet(Avto):
+#     def info(self):
+#         return super().info() + "\nBrend: Chevrolet"
+# m = Mercedes("E-Class", "E200", 2021)
+# c = Chevrolet("Malibu", "LT", 2020)
+# print(m.info())
+# print()
+# print(c.info())
+# 28 
+# class Texnika:
+#     def __init__(self, nom, model):
+#         self.nom = nom
+#         self.model = model
+#     def info(self):
+#         return f"{self.nom} {self.model}"
+# class Printer(Texnika):
+#     def info(self):
+#         return super().info() + "\nTur: Printer"
+# class Skanner(Texnika):
+#     def info(self):
+#         return super().info() + "\nTur: Skanner"
+# p = Printer("HP", "LaserJet Pro")
+# s = Skanner("Canon", "CanoScan LiDE 300")
+# print(p.info())
+# print()
+# print(s.info())
+# 29
+#     def __init__(self, ism, yosh, sport_turi):
+#         self.ism = ism
+#         self.yosh = yosh
+#         self.sport_turi = sport_turi
+#     def info(self):
+#         return f"Sportchi: {self.ism}\nYosh: {self.yosh}\nSport turi: {self.sport_turi}"
+# class Futbolchi(Sportchi):
+#     def __init__(self, ism, yosh, sport_turi, jamoa, pozitsiya):
+#         super().__init__(ism, yosh, sport_turi)
+#         self.jamoa = jamoa
+#         self.pozitsiya = pozitsiya
+#     def info(self):
+#         return super().info() + f"\nJamoa: {self.jamoa}\nPozitsiya: {self.pozitsiya}"
+# f = Futbolchi("Lionel Messi", 36, "Futbol", "Inter Miami", "Hujumchi")
+# print(f.info())
+# 30
+# class Student:
+#     def __init__(self, ism, yosh, fakultet):
+#         self.ism = ism
+#         self.yosh = yosh
+#         self.fakultet = fakultet
+#     def info(self):
+#         return f"Student: {self.ism}\nYosh: {self.yosh}\nFakultet: {self.fakultet}"
+# class Talaba(Student):
+#     def __init__(self, ism, yosh, fakultet, kurs, guruh):
+#         super().__init__(ism, yosh, fakultet)
+#         self.kurs = kurs
+#         self.guruh = guruh
+#     def info(self):
+#         return super().info() + f"\nKurs: {self.kurs}\nGuruh: {self.guruh}"
+# t = Talaba("Anvar", 20, "Informatika", 2, "A-202")
+# print(t.info())
+# 31
+# class Ota:
+#     def __init__(self, ism, yosh):
+#         self.ism = ism
+#         self.yosh = yosh
+#     def info(self):
+#         return f"Ota: {self.ism}, Yosh: {self.yosh}"
+# class Bola(Ota):
+#     def __init__(self, ism, yosh, maktab):
+#         super().__init__(ism, yosh)
+#         self.maktab = maktab
+#         self.yosh += 5 
+#     def info(self):
+#         return super().info() + f", Maktab: {self.maktab}"
+# b = Bola("Jasur", 10, "23-maktab")
+# print(b.info())
+# 32
+# class Ota:
+#     def hisoblash(self, a, b):
+#         return a + b
+# class Bola(Ota):
+#     def hisoblash(self, a, b):
+#         return a * b
+# o = Ota()
+# b = Bola()
+# print("Ota klass yig'indi:", o.hisoblash(7, 4))
+# print("Bola klass ko'paytma:", b.hisoblash(7, 4))
+# 33 
+# class Ustoz:
+#     def __init__(self, ism, fan):
+#         self.ism = ism
+#         self.fan = fan
+#     def dars_berish(self):
+#         return f"{self.ism} {self.fan} darsi bermoqda."
+# class Maktab:
+#     def __init__(self, nomi, manzili):
+#         self.nomi = nomi
+#         self.manzili = manzili
+#     def maktab_malumot(self):
+#         return f"Maktab: {self.nomi}, Manzil: {self.manzili}"
+# class Sinf(Ustoz, Maktab):
+#     def __init__(self, ism, fan, maktab_nomi, maktab_manzili, sinf_nomeri):
+#         Ustoz.__init__(self, ism, fan)
+#         Maktab.__init__(self, maktab_nomi, maktab_manzili)
+#         self.sinf_nomeri = sinf_nomeri
+#     def sinf_malumot(self):
+#         ustoz_info = self.dars_berish()
+#         maktab_info = self.maktab_malumot()
+#         return f"{ustoz_info}\n{maktab_info}\nSinf nomeri: {self.sinf_nomeri}"
+# s = Sinf("Olim", "Matematika", "Toshkent maktabi", "Toshkent, Shayxontohur", "10-B")
+# print(s.sinf_malumot())
+# 34 
+# class Ustoz:
+#     def __init__(self, ism, fan):
+#         self.ism = ism
+#         self.fan = fan
+#     def dars_berish(self):
+#         return f"{self.ism} {self.fan} darsi bermoqda."
+# class Maktab:
+#     def __init__(self, nomi, manzili):
+#         self.nomi = nomi
+#         self.manzili = manzili
+#     def maktab_malumot(self):
+#         return f"Maktab: {self.nomi}, Manzil: {self.manzili}"
+# class Sinf(Ustoz, Maktab):
+#     def __init__(self, ism, fan, maktab_nomi, maktab_manzili, sinf_nomeri):
+#         super().__init__(ism, fan)
+#         Maktab.__init__(self, maktab_nomi, maktab_manzili)
+#         self.sinf_nomeri = sinf_nomeri
+#     def sinf_malumot(self):
+#         ustoz_info = self.dars_berish()
+#         maktab_info = self.maktab_malumot()
+#         return f"{ustoz_info}\n{maktab_info}\nSinf nomeri: {self.sinf_nomeri}"
+# s = Sinf("Olim", "Matematika", "Toshkent maktabi", "Toshkent, Shayxontohur", "10-B")
+# print(s.sinf_malumot())
+# 35
+# class Hayvon:
+#     def __init__(self, nomi):
+#         self.nomi = nomi
+#     def ovoz_chiqarish(self):
+#         return "Noma'lum ovoz"
+# class Mushuk(Hayvon):
+#     def ovoz_chiqarish(self):
+#         return "Miyav"
+# class Baliq(Hayvon):
+#     def ovoz_chiqarish(self):
+#         return "..."
+# m = Mushuk("Murchik")
+# b = Baliq("Bobby")  
+# print(f"{m.nomi} ovozi: {m.ovoz_chiqarish()}")
+# print(f"{b.nomi} ovozi: {b.ovoz_chiqarish()}")
+# 36
+# class Kompaniya:
+#     def __init__(self, nomi, sanoat_turi):
+#         self.nomi = nomi
+#         self.sanoat_turi = sanoat_turi
+#     def info(self):
+#         return f"Kompaniya: {self.nomi}\nSanoat turi: {self.sanoat_turi}"
+# class ITKompaniya(Kompaniya):
+#     def __init__(self, nomi, sanoat_turi, dasturchilar_soni, loyihalar_soni):
+#         super().__init__(nomi, sanoat_turi)
+#         self.dasturchilar_soni = dasturchilar_soni
+#         self.loyihalar_soni = loyihalar_soni
+#     def info(self):
+#         return super().info() + f"\nDasturchilar soni: {self.dasturchilar_soni}\nLoyihalar soni: {self.loyihalar_soni}"
+# it_komp = ITKompaniya("Tech Solutions", "Axborot texnologiyalari", 150, 25)
+# print(it_komp.info())
+# 21.11.2025
+# 37
+# class Maxsulot:
+#     def __init__(self, nom, narx, kategoriya):
+#         self.nom = nom
+#         self.narx = narx
+#         self.kategoriya = kategoriya
+#     def info(self):
+#         return f"{self.nom} - {self.narx} so'm ({self.kategoriya})"
+# class Ichimlik(Maxsulot):
+#     def __init__(self, nom, narx, kategoriya, hajmi, shakar_miqdori):
+#         super().__init__(nom, narx, kategoriya)
+#         self.hajmi = hajmi
+#         self.shakar_miqdori = shakar_miqdori
+#     def info(self):
+#         return super().info() + f"\nHajmi: {self.hajmi} ml\nShakar miqdori: {self.shakar_miqdori} gramm"
+# ichimlik1 = Ichimlik("Coca-Cola", 8000, "Ichimlik", 500, 39)
+# ichimlik2 = Ichimlik("Fanta", 7500, "Ichimlik", 330, 35)
+# print(ichimlik1.info())
+# print()
+# print(ichimlik2.info())
+# 38
+# class Uskuna:
+#     def __init__(self,nomi,narxi):
+#         self.nomi = nomi
+#         self.narxi = narxi
+#     def info(self):
+#         return f"Nomi - {self.nomi}\nNarxi - {self.narxi}"
+# class Televizor(Uskuna):
+#     def __init__(self, nomi, narxi,modeli,gers):
+#         super().__init__(nomi, narxi)
+#         self.modeli = modeli
+#         self.gers = gers
+#     def get_info(self):
+#         return f"{super().info()}\nModeli - {self.modeli}\nGersi = {self.gers}"
+# t = Televizor("Artel","1300000","Smart Tv","120GH")
+# print(t.get_info())
+# # 39
+# class Avto:
+#     def __init__(self,nomi,rangi,probegi,modeli):
+#         self.nomi = nomi
+#         self.rangi = rangi
+#         self.probegi = probegi
+#         self.modeli = modeli
+#     def info(self):
+#         return f"Nomi: {self.nomi}\nRangi: {self.rangi}\nProbegi: {self.probegi}\nModeli: {self.modeli}"
+# class Elektromobil(Avto):
+#     def __init__(self, nomi, rangi, probegi, modeli,xolati,rasxoti):
+#         super().__init__(nomi, rangi, probegi, modeli)
+#         self.xolati = xolati
+#         self.rasxoti = rasxoti
+#     def get_info(self):
+#         return f"{super().info()}\nXolati: {self.xolati}\nRasxoti: {self.rasxoti}"
+# car = Elektromobil("Tesla","Oq",1000,"Ceybr Truck","Shovqinsiz va yangi","500 km/h")
+# print(car.get_info())
+#40
+# class Shaxs:
+#     def __init__(self, ism, yosh):
+#         self.ism = ism
+#         self.yosh = yosh
+#     def info(self):
+#         return f"Shaxs: {self.ism}, Yosh: {self.yosh}"
+# class Talaba(Shaxs):
+#     def __init__(self, ism, yosh, fakultet, kurs):
+#         super().__init__(ism, yosh)
+#         self.fakultet = fakultet
+#         self.kurs = kurs
+#     def info(self):
+#         return f"{super().info()} Fakultet: {self.fakultet}, Kurs: {self.kurs}"
+# class Oqituvchi(Shaxs):
+#     def __init__(self, ism, yosh, fan, tajriba):
+#         super().__init__(ism, yosh)
+#         self.fan = fan
+#         self.tajriba = tajriba
+#     def info(self):
+#         return f"{super().info()} Fan: {self.fan}, Tajriba: {self.tajriba} yil"
+# class Universitet:
+#     def __init__(self, nomi):
+#         self.nomi = nomi
+#         self.talabalar = []
+#         self.oqituvchilar = []
+#     def talaba_qoshish(self, talaba):
+#         self.talabalar.append(talaba)
+#     def oqituvchi_qoshish(self, oqituvchi):
+#         self.oqituvchilar.append(oqituvchi)
+#     def universitet_info(self):
+#         info = f"Universitet: {self.nomi}\n\nTalabalar:\n"
+#         for talaba in self.talabalar:
+#             info += talaba.info() + "\n"
+#         info += "\nO'qituvchilar:\n"
+#         for oqituvchi in self.oqituvchilar:
+#             info += oqituvchi.info() + "\n"
+#         return info
+# uni = Universitet("Toshkent Davlat Universiteti")
+# t1 = Talaba("Zafarbek", 20, "Informatika", 2)
+# t2 = Talaba("Salimbek", 22, "Matematika", 3)
+# o1 = Oqituvchi("Mirzabek", 45, "Fizika", 20)
+# o2 = Oqituvchi("Hikmat", 38, "Kimyo", 15)
+# uni.talaba_qoshish(t1)
+# uni.talaba_qoshish(t2)
+# uni.oqituvchi_qoshish(o1)
+# uni.oqituvchi_qoshish(o2)
+# print(uni.universitet_info())
+#41
+# class Inson:
+#     def __init__(self, ism, yosh, jins):
+#         self.ism = ism
+#         self.yosh = yosh
+#         self.jins = jins
+#     def info(self):
+#         return f"Inson: {self.ism}, Yosh: {self.yosh}, Jins: {self.jins}"
+# class Shifokor(Inson):
+#     def __init__(self, ism, yosh, jins, mutaxassislik, tajriba):
+#         super().__init__(ism, yosh, jins)
+#         self.mutaxassislik = mutaxassislik
+#         self.tajriba = tajriba
+#     def info(self):
+#         return f"{super().info()}, Mutaxassislik: {self.mutaxassislik}, Tajriba: {self.tajriba} yil"
+# shifokor1 = Shifokor("Dr. Ali", 40, "Erkak", "Kardiolog", 15)
+# shifokor2 = Shifokor("Dr. Laylo", 35, "Ayol", "Nevrolog", 10)
+# print(shifokor1.info())
+# print(shifokor2.info())
+# 24.11.2025
+# 42
+# class Kitob:
+#     def __init__(self, nom, muallif, bet_soni):
+#         self.nom = nom
+#         self.muallif = muallif
+#         self.bet_soni = bet_soni
+#     def info(self):
+#         return f"Kitob: {self.nom} - {self.muallif}, {self.bet_soni} bet"  
+# class AudioKitob(Kitob):
+#     def __init__(self, nom, muallif, bet_soni, audio_olchami, davomiylik):
+#         super().__init__(nom, muallif, bet_soni)
+#         self.audio_olchami = audio_olchami
+#         self.davomiylik = davomiylik
+#     def info(self):
+#         return super().info() + f"\nAudio fayl o'lchami: {self.audio_olchami} MB\nDavomiylik: {self.davomiylik} soat"
+# audio_kitob = AudioKitob("1984", "Jorj Oruell", 328, 150, 11)
+# print(audio_kitob.info())
+# 43
+# class Qurilma:
+#     def __init__(self, nomi, narxi, ishlab_chiqargan_yili):
+#         self.nomi = nomi
+#         self.narxi = narxi
+#         self.ishlab_chiqargan_yili = ishlab_chiqargan_yili
+#     def info(self):
+#         return f"Nomi: {self.nomi}\nNarxi: {self.narxi} so'm\nIshlab chiqarilgan yili: {self.ishlab_chiqargan_yili}"
+# class SmartWatch(Qurilma):
+#     def __init__(self, nomi, narxi, ishlab_chiqargan_yili, sensor_turi, batareya_ish_vaqti):
+#         super().__init__(nomi, narxi, ishlab_chiqargan_yili)
+#         self.sensor_turi = sensor_turi
+#         self.batareya_ish_vaqti = batareya_ish_vaqti
+#     def info(self):
+#         return super().info() + f"\nSensor turi: {self.sensor_turi}\nBatareya ish vaqti: {self.batareya_ish_vaqti} soat"
+# smart_watch = SmartWatch("Apple Watch Series 6", 2500000, 2020, "OLED", 18)
+# print(smart_watch.info())
+# 44
+# class Sportchi:
+#     def __init__(self, ism, yosh, sport_turi):
+#         self.ism = ism
+#         self.yosh = yosh
+#         self.sport_turi = sport_turi
+#     def info(self):
+#         return f"Sportchi: {self.ism}\nYosh: {self.yosh}\nSport turi: {self.sport_turi}"
+# class Basketbolchi(Sportchi):
+#     def __init__(self, ism, yosh, sport_turi, jamoa, pozitsiya):
+#         super().__init__(ism, yosh, sport_turi)
+#         self.jamoa = jamoa
+#         self.pozitsiya = pozitsiya
+#     def info(self):
+#         return super().info() + f"\nJamoa: {self.jamoa}\nPozitsiya: {self.pozitsiya}"
+# class Futbolchi(Sportchi):
+#     def __init__(self, ism, yosh, sport_turi, jamoa, pozitsiya):
+#         super().__init__(ism, yosh, sport_turi)
+#         self.jamoa = jamoa
+#         self.pozitsiya = pozitsiya
+#     def info(self):
+#         return super().info() + f"\nJamoa: {self.jamoa}\nPozitsiya: {self.pozitsiya}"
+# basketbolchi = Basketbolchi("LeBron James", 39, "Basketbol", "Los Angeles Lakers", "Hujumchi")
+# futbolchi = Futbolchi("Cristiano Ronaldo", 39, "Futbol", "Al Nassr", "Hujumchi")
+# print(basketbolchi.info())
+# print()
+# print(futbolchi.info())
+# 45
+# class Kompaniya:
+#     def __init__(self, nomi, sanoat_turi):
+#         self.nomi = nomi
+#         self.sanoat_turi = sanoat_turi
+#     def info(self):
+#         return f"Kompaniya: {self.nomi}\nSanoat turi: {self.sanoat_turi}"
+# class Rahbar(Kompaniya):
+#     def __init__(self, nomi, sanoat_turi, ism, lavozim, tajriba):
+#         super().__init__(nomi, sanoat_turi)
+#         self.ism = ism
+#         self.lavozim = lavozim
+#         self.tajriba = tajriba
+#     def info(self):
+#         return super().info() + f"\nRahbar: {self.ism}\nLavozim: {self.lavozim}\nTajriba: {self.tajriba} yil"
+# rahbar = Rahbar("Global Tech", "Axborot texnologiyalari", "Olimjon Karimov", "Bosh direktor", 15)
+# print(rahbar.info())
+# 46
+# class Hayvon:
+#     def __init__(self, nomi, yoshi):
+#         self.nomi = nomi
+#         self.yoshi = yoshi
+#     def info(self):
+#         return f"Hayvon: {self.nomi}, Yoshi: {self.yoshi} yil"
+# class Ot(Hayvon):
+#     def __init__(self, nomi, yoshi, zot, rang):
+#         super().__init__(nomi, yoshi)
+#         self.zot = zot
+#         self.rang = rang
+#     def info(self):
+#         return f"{super().info()}, Zot: {self.zot}, Rang: {self.rang}"
+# ot = Ot("Burqut", 5, "Arab", "Oq")
+# print(ot.info())
+# 47
+# class Mashina:
+#     def __init__(self, marka, model, yil):
+#         self.marka = marka
+#         self.model = model
+#         self.yil = yil
+#     def info(self):
+#         return f"{self.marka} {self.model}, yil: {self.yil}"
+# class YengilMashina(Mashina):
+#     def __init__(self, marka, model, yil, yoqilgʻi_turi, eshik_soni):
+#         super().__init__(marka, model, yil)
+#         self.yoqilgʻi_turi = yoqilgʻi_turi
+#         self.eshik_soni = eshik_soni
+#     def info(self):
+#         return super().info() + f"\nYoqilgʻi turi: {self.yoqilgʻi_turi}\nEshik soni: {self.eshik_soni}"
+# class YukMashina(Mashina):
+#     def __init__(self, marka, model, yil, yuk_kap, gabarit):
+#         super().__init__(marka, model, yil)
+#         self.yuk_kap = yuk_kap
+#         self.gabarit = gabarit
+#     def info(self):
+#         return super().info() + f"\nYuk ko'tarish qobiliyati: {self.yuk_kap} tonna\nGabarit: {self.gabarit} kub.m"
+# yengil_mashina = YengilMashina("Toyota", "Camry", 2020, "Benzin", 4)
+# yuk_mashina = YukMashina("Volvo", "FH16", 2019, 25, 60)
+# print(yengil_mashina.info())
+# print()
+# print(yuk_mashina.info())
+# 48
+# class Shaxs:
+#     def __init__(self, ism, yosh, jins):
+#         self.ism = ism
+#         self.yosh = yosh
+#         self.jins = jins
+#     def info(self):
+#         return f"Shaxs: {self.ism}, Yosh: {self.yosh}, Jins: {self.jins}"
+# class Dasturchi(Shaxs):
+#     def __init__(self, ism, yosh, jins, dasturlash_tili, tajriba):
+#         super().__init__(ism, yosh, jins)
+#         self.dasturlash_tili = dasturlash_tili
+#         self.tajriba = tajriba
+#     def info(self):
+#         return f"{super().info()}, Dasturlash tili: {self.dasturlash_tili}, Tajriba: {self.tajriba} oy"
+# dasturchi = Dasturchi("Zafarbek", 14, "Erkak", "Python", 7)
+# print(dasturchi.info())
+# 49
+# class Avto:
+#     def __init__(self,avto_name,avto_year):
+#         self.avto_name = avto_name
+#         self.avto_year = avto_year
+#     def get_info(self):
+#         return f"Avto name: {self.avto_name}\nAvto year: {self.avto_year}"
+# class Detail(Avto):
+#     def __init__(self, avto_name, avto_year, avto_color, about_avto):
+#         super().__init__(avto_name, avto_year) 
+#         self.avto_color = avto_color
+#         self.about_avto = about_avto
+#     def main_info(self):
+#         return f"The avtob:\n{self.get_info()} \nand more details {self.avto_color}, {self.about_avto}"
+# avto = Detail("Gentra",2020,"Red","Yaxshi holatda")
+# print(avto.main_info())
+# 50
+# class Ota:
+#     def __init__(self, ism, yosh):
+#         self.ism = ism
+#         self.yosh = yosh
+#     def info(self):
+#         return f"Ota: {self.ism}, Yosh: {self.yosh}"
+# class Bola(Ota):
+#     def __init__(self, ism, yosh, maktab):
+#         super().__init__(ism, yosh)
+#         self.maktab = maktab
+#     def info(self):
+#         return super().info() + f", Maktab: {self.maktab}"
+# b = Bola("Jasur", 10, "23-maktab")
+# print(b.info())
+# o = Ota("Anvar", 40)
+# print(o.info())
